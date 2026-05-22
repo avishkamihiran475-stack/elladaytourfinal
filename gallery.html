@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Ella Day Tours Sri Lanka</title>
+  <meta name="description" content="Explore our gallery of stunning images from Ella, Sri Lanka. See the beauty of Nine Arch Bridge, Little Adam's Peak, and more.">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <style>
+    /* Additional Gallery Styles */
+    .gallery-filter {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-bottom: 40px;
+      flex-wrap: wrap;
+    }
+    
+    .filter-btn {
+      padding: 12px 30px;
+      background: transparent;
+      border: 2px solid var(--dark-green);
+      color: var(--dark-green);
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      border-radius: 50px;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: var(--dark-green);
+      color: var(--white);
+    }
+    
+    .full-gallery {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+    
+    .full-gallery .gallery-item {
+      aspect-ratio: auto;
+      height: 280px;
+    }
+    
+    .full-gallery .gallery-item.tall {
+      grid-row: span 2;
+      height: 580px;
+    }
+    
+    .full-gallery .gallery-item.wide {
+      grid-column: span 2;
+    }
+    
+    @media (max-width: 1200px) {
+      .full-gallery {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+    
+    @media (max-width: 768px) {
+      .full-gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+      }
+      
+      .full-gallery .gallery-item,
+      .full-gallery .gallery-item.tall,
+      .full-gallery .gallery-item.wide {
+        grid-row: span 1;
+        grid-column: span 1;
+        height: 200px;
+      }
+    }
+    
+    @media (max-width: 480px) {
+      .full-gallery .gallery-item,
+      .full-gallery .gallery-item.tall,
+      .full-gallery .gallery-item.wide {
+        height: 150px;
+      }
+    }
+  </style>
+</head>
+<body>
+  
+  <!-- ============================================
+       NAVIGATION
+       ============================================ -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">
+          
+        </div>
+        <span class="logo-text">Ella <span>Day</span> Tours</span>
+      </a>
+      
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="places.html" class="nav-link">Places in Ella</a></li>
+        <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+        <li><a href="blog.html" class="nav-link">Blog</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+        <div class="menu-close">
+          
+        </div>
+      </ul>
+      
+      <div class="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+  
+  <!-- ============================================
+       PAGE HERO
+       ============================================ -->
+  <section class="hero page-hero">
+    <div class="hero-bg" style="background-image: url('images/gallery.webp');"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-subtitle">Visual Journey</p>
+      <h1 class="hero-title">Our Gallery</h1>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <i class="fas fa-chevron-right"></i>
+        <span>Gallery</span>
+      </div>
+    </div>
+  </section>
+  
+  <!-- ============================================
+       GALLERY SECTION
+       ============================================ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-subtitle">Captured Moments</p>
+        <h2 class="section-title">Explore Ella Through Our Lens</h2>
+        <p class="section-description">Browse through our collection of stunning photographs showcasing the beauty of Ella and its surroundings.</p>
+      </div>
+      
+      <!-- Gallery Filter -->
+      <div class="gallery-filter reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="landmarks">Landmarks</button>
+        <button class="filter-btn" data-filter="nature">Nature</button>
+        <button class="filter-btn" data-filter="adventure">Adventure</button>
+      </div>
+      
+      <!-- Gallery Grid -->
+      <div class="full-gallery">
+        <div class="gallery-item tall reveal stagger-1" data-category="landmarks">
+          <img src="images/nine-arch-bridge.webp" alt="Nine Arch Bridge">
+          <div class="gallery-overlay">
+            <div class="gallery-icon"><i class="fas fa-search-plus"></i></div>
+          </div>
+        </div>
+        
+        <div class="gallery-item reveal stagger-2" data-category="nature">
+          <img src="images/tea-plantation.jpg" alt="Tea Plantation">
+          <div class="gallery-overlay">
+            <div class="gallery-icon"><i class="fas fa-search-plus"></i></div>
+          </div>
+        </div>
+        
+        <div class="gallery-item reveal stagger-3" data-category="adventure">
+          <img src="images/little-adams-peak.webp" alt="Little Adam's Peak">
+          <div class="gallery-overlay">
+            <div class="gallery-icon"><i class="fas fa-search-plus"></i></div>
+          </div>
+        </div>
+        
+        <div class="gallery-item reveal stagger-4" data-category="nature">
+          <img src="images/ravana-falls.jpg" alt="Ravana Falls">
+          <div class="gallery-overlay">
+            <div class="gallery-icon"><i class="fas fa-search-plus"></i></div>
+          </div>
+        </div>
+        
+        <div class="gallery-item wide reveal stagger-5" data-category="landmarks">
+          <img src="images/train-journey.jpg" alt="Train Journey">
+          <div class="gallery-overlay">
+            <div class="gallery-icon"><i class="fas fa-search-plus"></i></div>
+          </div>
+        </div>
+        
+        <div class="gallery-item reveal stagger-1" data-category="nature">
+          <img src="images/ella-gap.webp" alt="Ella Gap">
+          <div class="gallery-overlay">
+            <div class="gallery-icon"><i class="fas fa-search-plus"></i></div>
+          </div>
+        </div>
+        
+        <div class="gallery-item reveal stagger-2" data-category="adventure">
+          <img src="images/little-adams-peak2.webp" alt="Hiking Adventure">
+          <div class="gallery-overlay">
+            <div class="gallery-icon"><i class="fas fa-search-plus"></i></div>
+          </div>
+        </div>
+        
+        <div class="gallery-item reveal stagger-3" data-category="nature">
+          <img src="images/ravana-falls2.jpg" alt="Ravana Falls View">
+          <div class="gallery-overlay">
+            <div class="gallery-icon"><i class="fas fa-search-plus"></i></div>
+          </div>
+        </div>
+        
+        <div class="gallery-item tall reveal stagger-4" data-category="adventure">
+          <img src="images/mountain-view.webp" alt="Mountain View">
+          <div class="gallery-overlay">
+            <div class="gallery-icon"><i class="fas fa-search-plus"></i></div>
+          </div>
+        </div>
+        
+        <!-- Additional Gallery Items with Same Images (for demo) -->
+        <div class="gallery-item reveal stagger-5" data-category="landmarks">
+          <img src="images/nine-arch-bridge.webp" alt="Nine Arch Bridge Side View">
+          <div class="gallery-overlay">
+            <div class="gallery-icon"><i class="fas fa-search-plus"></i></div>
+          </div>
+        </div>
+        
+        <div class="gallery-item reveal stagger-1" data-category="nature">
+          <img src="images/tea-plantation.jpg" alt="Tea Estate">
+          <div class="gallery-overlay">
+            <div class="gallery-icon"><i class="fas fa-search-plus"></i></div>
+          </div>
+        </div>
+        
+        <div class="gallery-item wide reveal stagger-2" data-category="adventure">
+          <img src="images/little-adams-peak.webp" alt="Summit View">
+          <div class="gallery-overlay">
+            <div class="gallery-icon"><i class="fas fa-search-plus"></i></div>
+          </div>
+        </div>
+        
+        <div class="gallery-item reveal stagger-3" data-category="nature">
+          <img src="images/ravana-falls.jpg" alt="Waterfall Pool">
+          <div class="gallery-overlay">
+            <div class="gallery-icon"><i class="fas fa-search-plus"></i></div>
+          </div>
+        </div>
+        
+        <div class="gallery-item reveal stagger-4" data-category="landmarks">
+          <img src="images/train-journey.jpg" alt="Train on Bridge">
+          <div class="gallery-overlay">
+            <div class="gallery-icon"><i class="fas fa-search-plus"></i></div>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+  
+  <!-- ============================================
+       VIDEO SECTION
+       ============================================ -->
+  <section class="section" style="background: var(--light-gray);">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-subtitle">Experience Ella</p>
+        <h2 class="section-title">Watch Our Journey</h2>
+        <p class="section-description">Take a virtual tour through Ella and see what awaits you on your adventure.</p>
+      </div>
+      
+      <div class="reveal" style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 20px; box-shadow: var(--shadow);">
+        <iframe 
+          src="https://www.youtube.com/watch?v=yYuuDQbnvpU" 
+          style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none;"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+  </section>
+  
+  <!-- ============================================
+       INSTAGRAM SECTION
+       ============================================ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-subtitle">Follow Us</p>
+        <h2 class="section-title">@elladaytours</h2>
+        <p class="section-description">Follow us on Instagram for daily inspiration and behind-the-scenes content from our tours.</p>
+      </div>
+      
+      <div class="gallery-grid" style="grid-template-columns: repeat(6, 1fr);">
+        <div class="gallery-item reveal stagger-1" style="aspect-ratio: 1;">
+          <img src="images/nine-arch-bridge.webp" alt="Instagram 1">
+          <div class="gallery-overlay">
+            <div class="gallery-icon"><i class="fab fa-instagram"></i></div>
+          </div>
+        </div>
+        <div class="gallery-item reveal stagger-2" style="aspect-ratio: 1;">
+          <img src="images/little-adams-peak.webp" alt="Instagram 2">
+          <div class="gallery-overlay">
+            <div class="gallery-icon"><i class="fab fa-instagram"></i></div>
+          </div>
+        </div>
+        <div class="gallery-item reveal stagger-3" style="aspect-ratio: 1;">
+          <img src="images/ravana-falls.jpg" alt="Instagram 3">
+          <div class="gallery-overlay">
+            <div class="gallery-icon"><i class="fab fa-instagram"></i></div>
+          </div>
+        </div>
+        <div class="gallery-item reveal stagger-4" style="aspect-ratio: 1;">
+          <img src="images/tea-plantation.jpg" alt="Instagram 4">
+          <div class="gallery-overlay">
+            <div class="gallery-icon"><i class="fab fa-instagram"></i></div>
+          </div>
+        </div>
+        <div class="gallery-item reveal stagger-5" style="aspect-ratio: 1;">
+          <img src="images/train-journey.jpg" alt="Instagram 5">
+          <div class="gallery-overlay">
+            <div class="gallery-icon"><i class="fab fa-instagram"></i></div>
+          </div>
+        </div>
+        <div class="gallery-item reveal stagger-1" style="aspect-ratio: 1;">
+          <img src="images/ella-gap.webp" alt="Instagram 6">
+          <div class="gallery-overlay">
+            <div class="gallery-icon"><i class="fab fa-instagram"></i></div>
+          </div>
+        </div>
+      </div>
+      
+      <div style="text-align: center; margin-top: 50px;" class="reveal">
+        <a href="https://instagram.com" target="_blank" class="btn btn-primary">
+          <i class="fab fa-instagram"></i>
+          Follow on Instagram
+        </a>
+      </div>
+    </div>
+  </section>
+  
+  <!-- ============================================
+       CTA SECTION
+       ============================================ -->
+  <section class="hero" style="height: 50vh; min-height: 400px;">
+    <div class="hero-bg" style="background-image: url('images/ravana-falls2.jpg'); background-attachment: scroll;"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h2 class="hero-title" style="font-size: clamp(2rem, 5vw, 3.5rem);">Want to See More?</h2>
+      <p class="hero-description">Book a tour with us and create your own unforgettable memories in Ella.</p>
+      <div class="hero-buttons">
+        <a href="contact.html" class="btn btn-primary">
+          <i class="fas fa-calendar-check"></i>
+          Book a Tour
+        </a>
+        <a href="tel:+94771234567" class="btn btn-secondary">
+          <i class="fas fa-phone"></i>
+          Call Us
+        </a>
+      </div>
+    </div>
+  </section>
+  
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo" style="margin-bottom: 20px; display: inline-flex;">
+            <div class="logo-icon">
+              <i class="fas fa-mountain"></i>
+            </div>
+            <span class="logo-text">Ella <span>Day</span> Tours</span>
+          </a>
+          <p class="footer-text">Your trusted partner for unforgettable adventures in Ella, Sri Lanka. We create memories that last a lifetime.</p>
+          <div class="social-links">
+            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-tripadvisor"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+            <li><a href="places.html"><i class="fas fa-chevron-right"></i> Places in Ella</a></li>
+            <li><a href="gallery.html"><i class="fas fa-chevron-right"></i> Gallery</a></li>
+            <li><a href="blog.html"><i class="fas fa-chevron-right"></i> Blog</a></li>
+            <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+            <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h4 class="footer-title">Popular Tours</h4>
+          <ul class="footer-links">
+            <li><a href="places.html"><i class="fas fa-chevron-right"></i> Nine Arch Bridge</a></li>
+            <li><a href="places.html"><i class="fas fa-chevron-right"></i> Little Adam's Peak</a></li>
+            <li><a href="places.html"><i class="fas fa-chevron-right"></i> Ravana Falls</a></li>
+            <li><a href="places.html"><i class="fas fa-chevron-right"></i> Tea Plantations</a></li>
+            <li><a href="places.html"><i class="fas fa-chevron-right"></i> Ella Rock</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h4 class="footer-title">Contact Info</h4>
+          <ul class="footer-contact">
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <span>123 Main Street, Ella,<br>Uva Province, Sri Lanka</span>
+            </li>
+            <li>
+              <i class="fas fa-phone"></i>
+              <span>+94 76 217 4104</span>
+            </li>
+            <li>
+              <i class="fas fa-envelope"></i>
+              <span>info@elladaytours.com</span>
+            </li>
+            <li>
+              <i class="fas fa-clock"></i>
+              <span>Daily: 6:00 AM - 8:00 PM</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2024 Ella Day Tours. All rights reserved. | Website created by <a href="#">Growth Code Studio</a></p>
+      </div>
+    </div>
+  </footer>
+  
+  <!-- ============================================
+       WHATSAPP BUTTON
+       ============================================ -->
+  <a href="https://wa.me/94762174104" class="whatsapp-btn" target="_blank" title="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+  
+  <!-- ============================================
+       GO TO TOP BUTTON
+       ============================================ -->
+  <div class="go-top">
+    <i class="fas fa-chevron-up"></i>
+  </div>
+  
+  <!-- Custom JavaScript -->
+  <script src="js/main.js"></script>
+  
+  <!-- Gallery Filter Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const galleryItems = document.querySelectorAll('.gallery-item');
+      
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', function() {
+          // Remove active class from all buttons
+          filterBtns.forEach(b => b.classList.remove('active'));
+          // Add active class to clicked button
+          this.classList.add('active');
+          
+          const filter = this.getAttribute('data-filter');
+          
+          galleryItems.forEach(item => {
+            if (filter === 'all' || item.getAttribute('data-category') === filter) {
+              item.style.display = 'block';
+              setTimeout(() => {
+                item.style.opacity = '1';
+                item.style.transform = 'scale(1)';
+              }, 10);
+            } else {
+              item.style.opacity = '0';
+              item.style.transform = 'scale(0.8)';
+              setTimeout(() => {
+                item.style.display = 'none';
+              }, 300);
+            }
+          });
+        });
+      });
+    });
+  </script>
+</body>
+</html>

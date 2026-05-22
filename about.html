@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Ella Day Tours Sri Lanka</title>
+  <meta name="description" content="Learn about Ella Day Tours, your trusted local tour operator in Ella, Sri Lanka. Our story, mission, and passionate team.">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <style>
+    /* About Page Specific Styles */
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+    
+    .team-card {
+      background: var(--white);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: var(--transition);
+      text-align: center;
+    }
+    
+    .team-card:hover {
+      transform: translateY(-10px);
+      box-shadow: var(--shadow-hover);
+    }
+    
+    .team-image {
+      height: 300px;
+      overflow: hidden;
+      background: var(--light-gray);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    
+    .team-image i {
+      font-size: 100px;
+      color: var(--dark-green);
+      opacity: 0.3;
+    }
+    
+    .team-content {
+      padding: 30px;
+    }
+    
+    .team-name {
+      font-size: 1.4rem;
+      color: var(--dark-green);
+      margin-bottom: 5px;
+    }
+    
+    .team-role {
+      color: var(--orange);
+      font-size: 0.95rem;
+      margin-bottom: 15px;
+    }
+    
+    .team-social {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+    }
+    
+    .team-social a {
+      width: 40px;
+      height: 40px;
+      background: var(--light-gray);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--dark-green);
+      transition: var(--transition);
+    }
+    
+    .team-social a:hover {
+      background: var(--orange);
+      color: var(--white);
+    }
+    
+    .timeline {
+      position: relative;
+      padding-left: 40px;
+    }
+    
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 10px;
+      top: 0;
+      bottom: 0;
+      width: 3px;
+      background: var(--orange);
+    }
+    
+    .timeline-item {
+      position: relative;
+      margin-bottom: 40px;
+      padding-left: 30px;
+    }
+    
+    .timeline-item::before {
+      content: '';
+      position: absolute;
+      left: -36px;
+      top: 5px;
+      width: 20px;
+      height: 20px;
+      background: var(--orange);
+      border-radius: 50%;
+      border: 4px solid var(--white);
+      box-shadow: 0 0 0 3px var(--orange);
+    }
+    
+    .timeline-year {
+      font-family: 'Oswald', sans-serif;
+      font-size: 1.2rem;
+      color: var(--orange);
+      font-weight: 700;
+    }
+    
+    .timeline-title {
+      font-size: 1.3rem;
+      color: var(--dark-green);
+      margin: 10px 0;
+    }
+    
+    .timeline-text {
+      color: var(--gray);
+    }
+    
+    .value-card {
+      background: var(--white);
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: var(--shadow);
+      text-align: center;
+      transition: var(--transition);
+    }
+    
+    .value-card:hover {
+      transform: translateY(-10px);
+      box-shadow: var(--shadow-hover);
+    }
+    
+    .value-icon {
+      width: 80px;
+      height: 80px;
+      background: var(--orange);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 25px;
+      color: var(--white);
+      font-size: 35px;
+    }
+    
+    .value-title {
+      font-size: 1.4rem;
+      color: var(--dark-green);
+      margin-bottom: 15px;
+    }
+    
+    .value-text {
+      color: var(--gray);
+    }
+  </style>
+</head>
+<body>
+  
+  <!-- ============================================
+       NAVIGATION
+       ============================================ -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">
+          
+        </div>
+        <span class="logo-text">Ella <span>Day</span> Tours</span>
+      </a>
+      
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="places.html" class="nav-link">Places in Ella</a></li>
+        <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+        <li><a href="blog.html" class="nav-link">Blog</a></li>
+        <li><a href="about.html" class="nav-link active">About</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+        <div class="menu-close">
+          
+          
+        </div>
+      </ul>
+      
+      <div class="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+  
+  <!-- ============================================
+       PAGE HERO
+       ============================================ -->
+  <section class="hero page-hero">
+    <div class="hero-bg" style="background-image: url('images/about.webp');"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-subtitle">Our Story</p>
+      <h1 class="hero-title">About Us</h1>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <i class="fas fa-chevron-right"></i>
+        <span>About Us</span>
+      </div>
+    </div>
+  </section>
+  
+  <!-- ============================================
+       ABOUT SECTION
+       ============================================ -->
+  <section class="section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images reveal-left">
+          <div class="about-main-image">
+            <img src="images/tea-plantation.jpg" alt="About Ella Day Tours">
+          </div>
+          <div class="about-sub-image">
+            <img src="images/nine-arch-bridge.webp" alt="Nine Arch Bridge">
+          </div>
+        </div>
+        <div class="about-content reveal-right">
+          <p class="section-subtitle">Who We Are</p>
+          <h2 class="about-title">Your Local Experts in Ella</h2>
+          <p class="about-text">Ella Day Tours was founded with a simple mission: to share the breathtaking beauty of Ella with travelers from around the world. As locals who have grown up exploring these misty mountains and lush tea plantations, we offer an authentic perspective that only true insiders can provide.</p>
+          <p class="about-text">What started as a small family operation has grown into one of Ella's most trusted tour companies, thanks to our commitment to exceptional service, safety, and creating unforgettable experiences for every guest.</p>
+          <p class="about-text">Our team of experienced guides are not just knowledgeable about the area's history and geography – they're passionate storytellers who bring each location to life with fascinating tales and local legends.</p>
+          
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-number" data-target="100">0</span>
+              <span class="stat-label">Happy Travelers</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="10">0</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="03">0</span>
+              <span class="stat-label">Expert Guides</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- ============================================
+       OUR VALUES
+       ============================================ -->
+  <section class="section" style="background: var(--light-gray);">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-subtitle">What Drives Us</p>
+        <h2 class="section-title">Our Core Values</h2>
+        <p class="section-description">These principles guide everything we do, from planning tours to interacting with our guests.</p>
+      </div>
+      
+      <div class="features-grid">
+        <div class="value-card reveal stagger-1">
+          <div class="value-icon">
+            <i class="fas fa-heart"></i>
+          </div>
+          <h3 class="value-title">Passion for Travel</h3>
+          <p class="value-text">We genuinely love what we do and are passionate about sharing Ella's beauty with every visitor.</p>
+        </div>
+        
+        <div class="value-card reveal stagger-2">
+          <div class="value-icon">
+            <i class="fas fa-shield-alt"></i>
+          </div>
+          <h3 class="value-title">Safety First</h3>
+          <p class="value-text">Your safety is our top priority. All our tours include comprehensive insurance and safety equipment.</p>
+        </div>
+        
+        <div class="value-card reveal stagger-3">
+          <div class="value-icon">
+            <i class="fas fa-leaf"></i>
+          </div>
+          <h3 class="value-title">Sustainable Tourism</h3>
+          <p class="value-text">We're committed to preserving Ella's natural beauty through eco-friendly practices and supporting local communities.</p>
+        </div>
+        
+        <div class="value-card reveal stagger-4">
+          <div class="value-icon">
+            <i class="fas fa-star"></i>
+          </div>
+          <h3 class="value-title">Excellence</h3>
+          <p class="value-text">We strive for excellence in every aspect of our service, from the first inquiry to the final goodbye.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- ============================================
+       OUR JOURNEY
+       ============================================ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-subtitle">Our History</p>
+        <h2 class="section-title">Our Journey</h2>
+        <p class="section-description">From humble beginnings to becoming one of Ella's most trusted tour operators.</p>
+      </div>
+      
+      <div class="timeline reveal">
+        <div class="timeline-item">
+          <span class="timeline-year">2014</span>
+          <h3 class="timeline-title">The Beginning</h3>
+          <p class="timeline-text">Ella Day Tours was founded by a local family with a passion for sharing their hometown's beauty with visitors from around the world.</p>
+        </div>
+        
+        <div class="timeline-item">
+          <span class="timeline-year">2016</span>
+          <h3 class="timeline-title">Growing Team</h3>
+          <p class="timeline-text">As demand grew, we expanded our team to include experienced local guides who share our passion for Ella's natural wonders.</p>
+        </div>
+        
+        <div class="timeline-item">
+          <span class="timeline-year">2018</span>
+          <h3 class="timeline-title">Award Recognition</h3>
+          <p class="timeline-text">We were honored to receive the TripAdvisor Certificate of Excellence, recognizing our commitment to outstanding service.</p>
+        </div>
+        
+        <div class="timeline-item">
+          <span class="timeline-year">2020</span>
+          <h3 class="timeline-title">Adapting & Evolving</h3>
+          <p class="timeline-text">Despite global challenges, we adapted our services to ensure safe, private tours for travelers seeking outdoor adventures.</p>
+        </div>
+        
+        <div class="timeline-item">
+          <span class="timeline-year">2024</span>
+          <h3 class="timeline-title">Today & Beyond</h3>
+          <p class="timeline-text">Today, we've welcomed over 5,000 travelers and continue to innovate, offering new experiences while maintaining our personal touch.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- ============================================
+       OUR TEAM
+       ============================================ -->
+  <section class="section" style="background: var(--light-gray);">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-subtitle">Meet the Team</p>
+        <h2 class="section-title">Our Expert Guides</h2>
+        <p class="section-description">Passionate locals who know every trail, story, and hidden gem in Ella.</p>
+      </div>
+      
+      <div class="team-grid">
+        <div class="team-card reveal stagger-1">
+          <div class="team-image">
+            <img src="https://plus.unsplash.com/premium_photo-1689977927774-401b12d137d6?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8bWFufGVufDB8fDB8fHww" alt="Indika">
+          </div>
+          <div class="team-content">
+            <h3 class="team-name">Indika pradeep</h3>
+            <p class="team-role">Founder & Lead Guide</p>
+            <p style="color: var(--gray); font-size: 0.9rem; margin-bottom: 20px;">Born and raised in Ella with over 15 years of guiding experience.</p>
+            <div class="team-social">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="team-card reveal stagger-2">
+          <div class="team-image">
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/051/091/478/small/young-man-in-a-smart-suit-smiles-confidently-with-arms-crossed-against-a-plain-background-free-photo.jpeg" alt="Indika">
+          </div>
+          <div class="team-content">
+            <h3 class="team-name">Nimal Silva</h3>
+            <p class="team-role">Senior Guide</p>
+            <p style="color: var(--gray); font-size: 0.9rem; margin-bottom: 20px;">Expert in hiking trails and photography locations.</p>
+            <div class="team-social">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="team-card reveal stagger-3">
+          <div class="team-image">
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/038/962/461/small/ai-generated-caucasian-successful-confident-young-businesswoman-ceo-boss-bank-employee-worker-manager-with-arms-crossed-in-formal-wear-isolated-in-white-background-photo.jpg" alt="Indika">
+          </div>
+          <div class="team-content">
+            <h3 class="team-name">Dilani Fernando</h3>
+            <p class="team-role">Cultural Guide</p>
+            <p style="color: var(--gray); font-size: 0.9rem; margin-bottom: 20px;">Specializes in local history, culture, and storytelling.</p>
+            <div class="team-social">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+          </div>
+        </div>
+        
+      
+      </div>
+    </div>
+  </section>
+  
+  <!-- ============================================
+       WHY CHOOSE US
+   ============================================ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-subtitle">The Difference</p>
+        <h2 class="section-title">Why Choose Ella Day Tours?</h2>
+      </div>
+      
+      <div class="features-grid">
+        <div class="feature-card reveal stagger-1" style="text-align: left;">
+          <div class="feature-icon" style="margin: 0 0 20px 0;">
+            <i class="fas fa-map-signs"></i>
+          </div>
+          <h3 class="feature-title">Local Knowledge</h3>
+          <p class="feature-text">Our guides are locals who have explored every trail and know the best times to visit each location for the perfect experience.</p>
+        </div>
+        
+        <div class="feature-card reveal stagger-2" style="text-align: left;">
+          <div class="feature-icon" style="margin: 0 0 20px 0;">
+            <i class="fas fa-users"></i>
+          </div>
+          <h3 class="feature-title">Small Groups</h3>
+          <p class="feature-text">We keep our groups small to ensure personalized attention and a more intimate experience for every guest.</p>
+        </div>
+        
+        <div class="feature-card reveal stagger-3" style="text-align: left;">
+          <div class="feature-icon" style="margin: 0 0 20px 0;">
+            <i class="fas fa-clock"></i>
+          </div>
+          <h3 class="feature-title">Flexible Scheduling</h3>
+          <p class="feature-text">We work around your schedule and can customize tours to fit your interests, fitness level, and time constraints.</p>
+        </div>
+        
+        <div class="feature-card reveal stagger-4" style="text-align: left;">
+          <div class="feature-icon" style="margin: 0 0 20px 0;">
+            <i class="fas fa-tag"></i>
+          </div>
+          <h3 class="feature-title">Best Value</h3>
+          <p class="feature-text">Competitive pricing with no hidden fees. All entrance fees, transportation, and refreshments are included in our tour prices.</p>
+        </div>
+        
+        <div class="feature-card reveal stagger-5" style="text-align: left;">
+          <div class="feature-icon" style="margin: 0 0 20px 0;">
+            <i class="fas fa-camera"></i>
+          </div>
+          <h3 class="feature-title">Photo Assistance</h3>
+          <p class="feature-text">Our guides know the best photo spots and angles, helping you capture memories that will last a lifetime.</p>
+        </div>
+        
+        <div class="feature-card reveal stagger-1" style="text-align: left;">
+          <div class="feature-icon" style="margin: 0 0 20px 0;">
+            <i class="fas fa-headset"></i>
+          </div>
+          <h3 class="feature-title">24/7 Support</h3>
+          <p class="feature-text">We're always available to answer questions, provide recommendations, or assist with any concerns during your stay.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- ============================================
+       CTA SECTION
+       ============================================ -->
+  <section class="hero" style="height: 50vh; min-height: 400px;">
+    <div class="hero-bg" style="background-image: url('images/nine-arch-bridge.webp'); background-attachment: scroll;"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h2 class="hero-title" style="font-size: clamp(2rem, 5vw, 3.5rem);">Ready to Meet Our Team?</h2>
+      <p class="hero-description">Book a tour with us and experience Ella through the eyes of passionate local guides.</p>
+      <div class="hero-buttons">
+        <a href="contact.html" class="btn btn-primary">
+          <i class="fas fa-calendar-check"></i>
+          Book a Tour
+        </a>
+        <a href="tel:+94771234567" class="btn btn-secondary">
+          <i class="fas fa-phone"></i>
+          Call Us
+        </a>
+      </div>
+    </div>
+  </section>
+  
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo" style="margin-bottom: 20px; display: inline-flex;">
+            <div class="logo-icon">
+              <i class="fas fa-mountain"></i>
+            </div>
+            <span class="logo-text">Ella <span>Day</span> Tours</span>
+          </a>
+          <p class="footer-text">Your trusted partner for unforgettable adventures in Ella, Sri Lanka. We create memories that last a lifetime.</p>
+          <div class="social-links">
+            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-tripadvisor"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+            <li><a href="places.html"><i class="fas fa-chevron-right"></i> Places in Ella</a></li>
+            <li><a href="gallery.html"><i class="fas fa-chevron-right"></i> Gallery</a></li>
+            <li><a href="blog.html"><i class="fas fa-chevron-right"></i> Blog</a></li>
+            <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+            <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h4 class="footer-title">Popular Tours</h4>
+          <ul class="footer-links">
+            <li><a href="places.html"><i class="fas fa-chevron-right"></i> Nine Arch Bridge</a></li>
+            <li><a href="places.html"><i class="fas fa-chevron-right"></i> Little Adam's Peak</a></li>
+            <li><a href="places.html"><i class="fas fa-chevron-right"></i> Ravana Falls</a></li>
+            <li><a href="places.html"><i class="fas fa-chevron-right"></i> Tea Plantations</a></li>
+            <li><a href="places.html"><i class="fas fa-chevron-right"></i> Ella Rock</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h4 class="footer-title">Contact Info</h4>
+          <ul class="footer-contact">
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <span>123 Main Street, Ella,<br>Uva Province, Sri Lanka</span>
+            </li>
+            <li>
+              <i class="fas fa-phone"></i>
+              <span>+94 762 174104</span>
+            </li>
+            <li>
+              <i class="fas fa-envelope"></i>
+              <span>info@elladaytours.com</span>
+            </li>
+            <li>
+              <i class="fas fa-clock"></i>
+              <span>Daily: 6:00 AM - 8:00 PM</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2024 Ella Day Tours. All rights reserved. | Website created by <a href="#">Growth Code Studio</a></p>
+      </div>
+    </div>
+  </footer>
+  
+  <!-- ============================================
+       WHATSAPP BUTTON
+       ============================================ -->
+  <a href="https://wa.me/94762174104" class="whatsapp-btn" target="_blank" title="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+  
+  <!-- ============================================
+       GO TO TOP BUTTON
+       ============================================ -->
+  <div class="go-top">
+    <i class="fas fa-chevron-up"></i>
+  </div>
+  
+  <!-- Custom JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>

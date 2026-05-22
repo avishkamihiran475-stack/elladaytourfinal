@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Ella Day Tours Sri Lanka</title>
+  <meta name="description" content="Contact Ella Day Tours to book your adventure in Ella, Sri Lanka. Get in touch via phone, email, or WhatsApp.">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <style>
+    /* Contact Page Specific Styles */
+    .map-container {
+      position: relative;
+      padding-bottom: 40%;
+      height: 0;
+      overflow: hidden;
+      border-radius: 20px;
+      box-shadow: var(--shadow);
+    }
+    
+    .map-container iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+    
+    .faq-item {
+      background: var(--white);
+      border-radius: 15px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    
+    .faq-question {
+      padding: 25px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    
+    .faq-question:hover {
+      background: var(--light-gray);
+    }
+    
+    .faq-question h4 {
+      font-size: 1.1rem;
+      color: var(--dark-green);
+    }
+    
+    .faq-question i {
+      color: var(--orange);
+      font-size: 18px;
+      transition: var(--transition);
+    }
+    
+    .faq-item.active .faq-question i {
+      transform: rotate(180deg);
+    }
+    
+    .faq-answer {
+      padding: 0 30px;
+      max-height: 0;
+      overflow: hidden;
+      transition: var(--transition);
+    }
+    
+    .faq-item.active .faq-answer {
+      padding: 0 30px 25px;
+      max-height: 500px;
+    }
+    
+    .faq-answer p {
+      color: var(--gray);
+      line-height: 1.8;
+    }
+    
+    .booking-info {
+      background: var(--dark-green);
+      color: var(--white);
+      padding: 40px;
+      border-radius: 20px;
+      margin-top: 40px;
+    }
+    
+    .booking-info h3 {
+      font-size: 1.5rem;
+      margin-bottom: 20px;
+    }
+    
+    .booking-info ul {
+      list-style: none;
+    }
+    
+    .booking-info li {
+      display: flex;
+      align-items: flex-start;
+      gap: 15px;
+      margin-bottom: 15px;
+    }
+    
+    .booking-info i {
+      color: var(--orange);
+      font-size: 18px;
+      margin-top: 3px;
+    }
+    
+    @media (max-width: 768px) {
+      .map-container {
+        padding-bottom: 60%;
+      }
+    }
+  </style>
+</head>
+<body>
+  
+  <!-- ============================================
+       NAVIGATION
+       ============================================ -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">
+          
+        </div>
+        <span class="logo-text">Ella <span>Day</span> Tours</span>
+      </a>
+      
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="places.html" class="nav-link">Places in Ella</a></li>
+        <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+        <li><a href="blog.html" class="nav-link">Blog</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="contact.html" class="nav-link active">Contact</a></li>
+        <div class="menu-close">
+          
+        </div>
+      </ul>
+      
+      <div class="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+  
+  <!-- ============================================
+       PAGE HERO
+       ============================================ -->
+  <section class="hero page-hero">
+    <div class="hero-bg" style="background-image: url('images/contact.webp');"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-subtitle">Get in Touch</p>
+      <h1 class="hero-title">Contact Us</h1>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <i class="fas fa-chevron-right"></i>
+        <span>Contact</span>
+      </div>
+    </div>
+  </section>
+  
+  <!-- ============================================
+       CONTACT SECTION
+       ============================================ -->
+  <section class="section contact-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-subtitle">Let's Connect</p>
+        <h2 class="section-title">Plan Your Adventure</h2>
+        <p class="section-description">Ready to explore Ella? Reach out to us and we'll help you plan the perfect tour.</p>
+      </div>
+      
+      <div class="contact-grid">
+        <!-- Contact Info -->
+        <div class="contact-info reveal-left">
+          <div class="contact-card">
+            <div class="contact-icon">
+              <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <div class="contact-details">
+              <h4>Our Location</h4>
+              <p>123 Main Street, Ella<br>Uva Province, Sri Lanka</p>
+            </div>
+          </div>
+          
+          <div class="contact-card">
+            <div class="contact-icon">
+              <i class="fas fa-phone"></i>
+            </div>
+            <div class="contact-details">
+              <h4>Phone Number</h4>
+              <p>+94 76 217 4104<br>+94 78 253 1079</p>
+            </div>
+          </div>
+          
+          <div class="contact-card">
+            <div class="contact-icon">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <div class="contact-details">
+              <h4>Email Address</h4>
+              <p>info@elladaytours.com<br>bookings@elladaytours.com</p>
+            </div>
+          </div>
+          
+          <div class="contact-card">
+            <div class="contact-icon">
+              <i class="fas fa-clock"></i>
+            </div>
+            <div class="contact-details">
+              <h4>Working Hours</h4>
+              <p>Daily: 6:00 AM - 8:00 PM<br>Available 7 days a week</p>
+            </div>
+          </div>
+          
+          <div class="booking-info">
+            <h3><i class="fas fa-info-circle"></i> Booking Information</h3>
+            <ul>
+              <li>
+                <i class="fas fa-check-circle"></i>
+                <span>Advance booking recommended, especially during peak season (December-March)</span>
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i>
+                <span>Free cancellation up to 24 hours before the tour</span>
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i>
+                <span>All tours include pickup and drop-off from your hotel in Ella</span>
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i>
+                <span>Private tours available upon request</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+        
+        <!-- Contact Form -->
+        <div class="contact-form reveal-right">
+          <h3 style="font-size: 1.8rem; color: var(--dark-green); margin-bottom: 30px;">Send Us a Message</h3>
+          <form>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">First Name</label>
+                <input type="text" id="firstName" class="form-input" placeholder="John">
+              </div>
+              <div class="form-group">
+                <label class="form-label">Last Name</label>
+                <input type="text" id="lastName" class="form-input" placeholder="Doe">
+              </div>
+            </div>
+            
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Email Address</label>
+                <input type="email" id="email" class="form-input" placeholder="john@example.com">
+              </div>
+              <div class="form-group">
+                <label class="form-label">Phone Number</label>
+                <input type="tel" id="phone" class="form-input" placeholder="+94 77 123 4567">
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <label class="form-label">Preferred Tour</label>
+              <select class="form-input">
+                <option value="">Select a tour</option>
+                <option value="nine-arch">Nine Arch Bridge Tour</option>
+                <option value="little-adams">Little Adam's Peak Hike</option>
+                <option value="ravana">Ravana Falls Visit</option>
+                <option value="ella-rock">Ella Rock Trek</option>
+                <option value="full-day">Full Day Ella Tour</option>
+                <option value="custom">Custom Tour</option>
+              </select>
+            </div>
+            
+            <div class="form-group">
+              <label class="form-label">Preferred Date</label>
+              <input type="date" class="form-input">
+            </div>
+            
+            <div class="form-group">
+              <label class="form-label">Number of Travelers</label>
+              <input type="number" class="form-input" placeholder="2" min="1">
+            </div>
+            
+            <div class="form-group">
+              <label class="form-label">Message</label>
+              <textarea id="message" class="form-textarea" placeholder="Tell us about your travel plans, special requests, or questions..."></textarea>
+            </div>
+            
+            <button type="submit" class="btn btn-primary" style="width: 100%;">
+              <i class="fas fa-paper-plane"></i>
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- ============================================
+       MAP SECTION
+       ============================================ -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-subtitle">Find Us</p>
+        <h2 class="section-title">Our Location</h2>
+      </div>
+      
+      <div class="map-container reveal">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15842.123456789012!2d81.0466!3d6.8667!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae465955bc09a37%3A0x99c6f47e68!2sElla%2C%20Sri%20Lanka!5e0!3m2!1sen!2sus!4v1234567890123!5m2!1sen!2sus" 
+          allowfullscreen="" 
+          loading="lazy">
+        </iframe>
+      </div>
+    </div>
+  </section>
+  
+  <!-- ============================================
+       FAQ SECTION
+       ============================================ -->
+  <section class="section" style="background: var(--light-gray);">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-subtitle">Common Questions</p>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-description">Find answers to commonly asked questions about our tours and services.</p>
+      </div>
+      
+      <div class="faq-container" style="max-width: 800px; margin: 0 auto;">
+        <div class="faq-item reveal stagger-1">
+          <div class="faq-question">
+            <h4>What is the best time to visit Ella?</h4>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>The best time to visit Ella is from January to March and August to September when the weather is dry and pleasant. However, Ella's beauty can be enjoyed year-round, and the misty atmosphere during the monsoon season (May-July) has its own charm.</p>
+          </div>
+        </div>
+        
+        <div class="faq-item reveal stagger-2">
+          <div class="faq-question">
+            <h4>How do I book a tour?</h4>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>You can book a tour through our website contact form, by calling us directly at +94 77 123 4567, or via WhatsApp. We recommend booking at least 24 hours in advance, especially during peak tourist season.</p>
+          </div>
+        </div>
+        
+        <div class="faq-item reveal stagger-3">
+          <div class="faq-question">
+            <h4>What should I bring on the tour?</h4>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>We recommend bringing comfortable walking shoes, sunscreen, a hat, insect repellent, a reusable water bottle, and a light jacket for early morning hikes. Don't forget your camera for those amazing photo opportunities!</p>
+          </div>
+        </div>
+        
+        <div class="faq-item reveal stagger-4">
+          <div class="faq-question">
+            <h4>Are the tours suitable for children?</h4>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>Yes, many of our tours are family-friendly. The Nine Arch Bridge and Ravana Falls tours are suitable for all ages. For hiking tours like Little Adam's Peak and Ella Rock, we recommend them for children above 8 years old with reasonable fitness levels.</p>
+          </div>
+        </div>
+        
+        <div class="faq-item reveal stagger-5">
+          <div class="faq-question">
+            <h4>What is your cancellation policy?</h4>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>We offer free cancellation up to 24 hours before the scheduled tour. Cancellations made within 24 hours may be subject to a 50% charge. In case of bad weather, we will offer to reschedule or provide a full refund.</p>
+          </div>
+        </div>
+        
+        <div class="faq-item reveal stagger-1">
+          <div class="faq-question">
+            <h4>Do you provide hotel pickup?</h4>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-answer">
+            <p>Yes, all our tours include complimentary pickup and drop-off from any hotel or guesthouse in Ella town. For accommodations outside Ella, please contact us to arrange transportation.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- ============================================
+       CTA SECTION
+       ============================================ -->
+  <section class="hero" style="height: 50vh; min-height: 400px;">
+    <div class="hero-bg" style="background-image: url('images/train-journey.jpg'); background-attachment: scroll;"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h2 class="hero-title" style="font-size: clamp(2rem, 5vw, 3.5rem);">Still Have Questions?</h2>
+      <p class="hero-description">Our team is here to help. Reach out to us anytime via WhatsApp or phone.</p>
+      <div class="hero-buttons">
+        <a href="https://wa.me/94771234567" class="btn btn-primary" target="_blank">
+          <i class="fab fa-whatsapp"></i>
+          Chat on WhatsApp
+        </a>
+        <a href="tel:+94771234567" class="btn btn-secondary">
+          <i class="fas fa-phone"></i>
+          Call Now
+        </a>
+      </div>
+    </div>
+  </section>
+  
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo" style="margin-bottom: 20px; display: inline-flex;">
+            <div class="logo-icon">
+              <i class="fas fa-mountain"></i>
+            </div>
+            <span class="logo-text">Ella <span>Day</span> Tours</span>
+          </a>
+          <p class="footer-text">Your trusted partner for unforgettable adventures in Ella, Sri Lanka. We create memories that last a lifetime.</p>
+          <div class="social-links">
+            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-tripadvisor"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+            <li><a href="places.html"><i class="fas fa-chevron-right"></i> Places in Ella</a></li>
+            <li><a href="gallery.html"><i class="fas fa-chevron-right"></i> Gallery</a></li>
+            <li><a href="blog.html"><i class="fas fa-chevron-right"></i> Blog</a></li>
+            <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+            <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h4 class="footer-title">Popular Tours</h4>
+          <ul class="footer-links">
+            <li><a href="places.html"><i class="fas fa-chevron-right"></i> Nine Arch Bridge</a></li>
+            <li><a href="places.html"><i class="fas fa-chevron-right"></i> Little Adam's Peak</a></li>
+            <li><a href="places.html"><i class="fas fa-chevron-right"></i> Ravana Falls</a></li>
+            <li><a href="places.html"><i class="fas fa-chevron-right"></i> Tea Plantations</a></li>
+            <li><a href="places.html"><i class="fas fa-chevron-right"></i> Ella Rock</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h4 class="footer-title">Contact Info</h4>
+          <ul class="footer-contact">
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <span>123 Main Street, Ella,<br>Uva Province, Sri Lanka</span>
+            </li>
+            <li>
+              <i class="fas fa-phone"></i>
+              <span>+94 76 217 4104</span>
+            </li>
+            <li>
+              <i class="fas fa-envelope"></i>
+              <span>info@elladaytours.com</span>
+            </li>
+            <li>
+              <i class="fas fa-clock"></i>
+              <span>Daily: 6:00 AM - 8:00 PM</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2024 Ella Day Tours. All rights reserved. | Website created by <a href="#">Growth Code Studio</a></p>
+      </div>
+    </div>
+  </footer>
+  
+  <!-- ============================================
+       WHATSAPP BUTTON
+       ============================================ -->
+  <a href="https://wa.me/94762174104" class="whatsapp-btn" target="_blank" title="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+  
+  <!-- ============================================
+       GO TO TOP BUTTON
+       ============================================ -->
+  <div class="go-top">
+    <i class="fas fa-chevron-up"></i>
+  </div>
+  
+  <!-- Custom JavaScript -->
+  <script src="js/main.js"></script>
+  
+  <!-- FAQ Accordion Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const faqItems = document.querySelectorAll('.faq-item');
+      
+      faqItems.forEach(item => {
+        const question = item.querySelector('.faq-question');
+        
+        question.addEventListener('click', function() {
+          // Close all other items
+          faqItems.forEach(otherItem => {
+            if (otherItem !== item && otherItem.classList.contains('active')) {
+              otherItem.classList.remove('active');
+            }
+          });
+          
+          // Toggle current item
+          item.classList.toggle('active');
+        });
+      });
+    });
+  </script>
+</body>
+</html>

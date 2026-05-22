@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog | Ella Day Tours Sri Lanka</title>
+  <meta name="description" content="Read our travel blog for tips, guides, and stories about Ella, Sri Lanka. Discover the best time to visit and insider recommendations.">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <style>
+    /* Blog Specific Styles */
+    .blog-sidebar {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 50px;
+    }
+    
+    .sidebar-widget {
+      background: var(--white);
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: var(--shadow);
+      margin-bottom: 30px;
+    }
+    
+    .widget-title {
+      font-size: 1.3rem;
+      color: var(--dark-green);
+      margin-bottom: 20px;
+      padding-bottom: 15px;
+      border-bottom: 2px solid var(--orange);
+    }
+    
+    .category-list li {
+      margin-bottom: 12px;
+    }
+    
+    .category-list a {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--gray);
+      transition: var(--transition);
+    }
+    
+    .category-list a:hover {
+      color: var(--orange);
+      padding-left: 10px;
+    }
+    
+    .category-list i {
+      color: var(--orange);
+      font-size: 12px;
+    }
+    
+    .recent-post {
+      display: flex;
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+    
+    .recent-post-img {
+      width: 80px;
+      height: 80px;
+      border-radius: 10px;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+    
+    .recent-post-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    
+    .recent-post-content h5 {
+      font-size: 0.95rem;
+      color: var(--dark-green);
+      margin-bottom: 5px;
+      line-height: 1.4;
+    }
+    
+    .recent-post-content span {
+      font-size: 0.8rem;
+      color: var(--gray);
+    }
+    
+    .tag-cloud {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    
+    .tag {
+      padding: 8px 15px;
+      background: var(--light-gray);
+      border-radius: 20px;
+      font-size: 0.85rem;
+      color: var(--gray);
+      transition: var(--transition);
+    }
+    
+    .tag:hover {
+      background: var(--orange);
+      color: var(--white);
+    }
+    
+    @media (max-width: 992px) {
+      .blog-sidebar {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  
+  <!-- ============================================
+       NAVIGATION
+       ============================================ -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">
+          
+        </div>
+        <span class="logo-text">Ella <span>Day</span> Tours</span>
+      </a>
+      
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="places.html" class="nav-link">Places in Ella</a></li>
+        <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+        <li><a href="blog.html" class="nav-link active">Blog</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+        <div class="menu-close">
+          
+        </div>
+      </ul>
+      
+      <div class="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+  
+  <!-- ============================================
+       PAGE HERO
+       ============================================ -->
+  <section class="hero page-hero">
+    <div class="hero-bg" style="background-image: url('images/blogs.webp');"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-subtitle">Travel Stories</p>
+      <h1 class="hero-title">Our Blog</h1>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <i class="fas fa-chevron-right"></i>
+        <span>Blog</span>
+      </div>
+    </div>
+  </section>
+  
+  <!-- ============================================
+       BLOG SECTION
+       ============================================ -->
+  <section class="section blog-section">
+    <div class="container">
+      <div class="blog-sidebar">
+        
+        <!-- Main Blog Content -->
+        <div>
+          <!-- Blog Post 1 -->
+          <article class="blog-card reveal" style="margin-bottom: 40px;">
+            <div class="blog-image">
+              <img src="images/nine-arch-bridge.webp" alt="Nine Arch Bridge Guide">
+            </div>
+            <div class="blog-content">
+              <div class="blog-meta">
+                <span><i class="fas fa-calendar"></i> March 15, 2024</span>
+                <span><i class="fas fa-user"></i> Admin</span>
+                <span><i class="fas fa-folder"></i> Travel Guide</span>
+              </div>
+              <h3 class="blog-title">Complete Guide to Visiting Nine Arch Bridge in Ella</h3>
+              <p class="blog-excerpt">Discover everything you need to know about visiting the iconic Nine Arch Bridge in Ella. From the best time to visit to photography tips and how to get there, this comprehensive guide has you covered...</p>
+              <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </article>
+          
+          <!-- Blog Post 2 -->
+          <article class="blog-card reveal" style="margin-bottom: 40px;">
+            <div class="blog-image">
+              <img src="images/little-adams-peak.webp" alt="Little Adam's Peak Hike">
+            </div>
+            <div class="blog-content">
+              <div class="blog-meta">
+                <span><i class="fas fa-calendar"></i> March 10, 2024</span>
+                <span><i class="fas fa-user"></i> Admin</span>
+                <span><i class="fas fa-folder"></i> Hiking</span>
+              </div>
+              <h3 class="blog-title">Hiking Little Adam's Peak: A Beginner's Guide</h3>
+              <p class="blog-excerpt">Little Adam's Peak is one of the most rewarding hikes in Ella, offering stunning panoramic views with minimal effort. Learn about the trail, what to bring, and why sunrise is the best time to go...</p>
+              <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </article>
+          
+          <!-- Blog Post 3 -->
+          <article class="blog-card reveal" style="margin-bottom: 40px;">
+            <div class="blog-image">
+              <img src="images/train-journey.jpg" alt="Kandy to Ella Train">
+            </div>
+            <div class="blog-content">
+              <div class="blog-meta">
+                <span><i class="fas fa-calendar"></i> March 5, 2024</span>
+                <span><i class="fas fa-user"></i> Admin</span>
+                <span><i class="fas fa-folder"></i> Transportation</span>
+              </div>
+              <h3 class="blog-title">The World's Most Scenic Train Journey: Kandy to Ella</h3>
+              <p class="blog-excerpt">Experience one of the most beautiful train rides in the world. This guide covers everything from booking tickets to choosing the best seats for those Instagram-worthy shots...</p>
+              <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </article>
+          
+          <!-- Blog Post 4 -->
+          <article class="blog-card reveal" style="margin-bottom: 40px;">
+            <div class="blog-image">
+              <img src="images/tea-plantation.jpg" alt="Tea Plantations">
+            </div>
+            <div class="blog-content">
+              <div class="blog-meta">
+                <span><i class="fas fa-calendar"></i> February 28, 2024</span>
+                <span><i class="fas fa-user"></i> Admin</span>
+                <span><i class="fas fa-folder"></i> Culture</span>
+              </div>
+              <h3 class="blog-title">Exploring Ella's Famous Tea Plantations</h3>
+              <p class="blog-excerpt">Sri Lanka is world-renowned for its Ceylon tea, and Ella is at the heart of tea country. Discover the history of tea production and visit working plantations for tastings and tours...</p>
+              <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </article>
+          
+          <!-- Blog Post 5 -->
+          <article class="blog-card reveal" style="margin-bottom: 40px;">
+            <div class="blog-image">
+              <img src="images/ravana-falls.jpg" alt="Ravana Falls">
+            </div>
+            <div class="blog-content">
+              <div class="blog-meta">
+                <span><i class="fas fa-calendar"></i> February 20, 2024</span>
+                <span><i class="fas fa-user"></i> Admin</span>
+                <span><i class="fas fa-folder"></i> Waterfalls</span>
+              </div>
+              <h3 class="blog-title">Ravana Falls: Mythology and Natural Beauty</h3>
+              <p class="blog-excerpt">Named after the legendary King Ravana, this stunning waterfall is steeped in mythology. Learn about the legends, the best viewing spots, and how to safely enjoy a refreshing swim...</p>
+              <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </article>
+          
+          <!-- Blog Post 6 -->
+          <article class="blog-card reveal">
+            <div class="blog-image">
+              <img src="images/mountain-view.webp" alt="Best Time to Visit">
+            </div>
+            <div class="blog-content">
+              <div class="blog-meta">
+                <span><i class="fas fa-calendar"></i> February 15, 2024</span>
+                <span><i class="fas fa-user"></i> Admin</span>
+                <span><i class="fas fa-folder"></i> Travel Tips</span>
+              </div>
+              <h3 class="blog-title">Best Time to Visit Ella: Seasonal Guide</h3>
+              <p class="blog-excerpt">Planning your trip to Ella? This seasonal guide will help you choose the perfect time to visit based on weather, crowds, and what you want to experience in Sri Lanka's hill country...</p>
+              <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </article>
+          
+          <!-- Pagination -->
+          <div style="display: flex; justify-content: center; gap: 10px; margin-top: 50px;" class="reveal">
+            <a href="#" class="btn btn-secondary" style="padding: 12px 20px;"><i class="fas fa-chevron-left"></i></a>
+            <a href="#" class="btn btn-primary" style="padding: 12px 20px;">1</a>
+            <a href="#" class="btn btn-secondary" style="padding: 12px 20px;">2</a>
+            <a href="#" class="btn btn-secondary" style="padding: 12px 20px;">3</a>
+            <a href="#" class="btn btn-secondary" style="padding: 12px 20px;"><i class="fas fa-chevron-right"></i></a>
+          </div>
+        </div>
+        
+        <!-- Sidebar -->
+        <aside>
+          <!-- Search Widget -->
+          <div class="sidebar-widget reveal">
+            <h4 class="widget-title">Search</h4>
+            <form style="display: flex; gap: 10px;">
+              <input type="text" placeholder="Search blog..." class="form-input" style="flex: 1;">
+              <button type="submit" class="btn btn-primary" style="padding: 12px 20px;">
+                <i class="fas fa-search"></i>
+              </button>
+            </form>
+          </div>
+          
+          <!-- Categories Widget -->
+          <div class="sidebar-widget reveal">
+            <h4 class="widget-title">Categories</h4>
+            <ul class="category-list">
+              <li><a href="#"><i class="fas fa-chevron-right"></i> Travel Guide (12)</a></li>
+              <li><a href="#"><i class="fas fa-chevron-right"></i> Hiking (8)</a></li>
+              <li><a href="#"><i class="fas fa-chevron-right"></i> Culture (6)</a></li>
+              <li><a href="#"><i class="fas fa-chevron-right"></i> Food & Dining (5)</a></li>
+              <li><a href="#"><i class="fas fa-chevron-right"></i> Transportation (4)</a></li>
+              <li><a href="#"><i class="fas fa-chevron-right"></i> Travel Tips (10)</a></li>
+            </ul>
+          </div>
+          
+          <!-- Recent Posts Widget -->
+          <div class="sidebar-widget reveal">
+            <h4 class="widget-title">Recent Posts</h4>
+            <div class="recent-post">
+              <div class="recent-post-img">
+                <img src="images/nine-arch-bridge.webp" alt="Recent Post">
+              </div>
+              <div class="recent-post-content">
+                <h5>Complete Guide to Nine Arch Bridge</h5>
+                <span><i class="fas fa-calendar"></i> Mar 15, 2024</span>
+              </div>
+            </div>
+            <div class="recent-post">
+              <div class="recent-post-img">
+                <img src="images/little-adams-peak.webp" alt="Recent Post">
+              </div>
+              <div class="recent-post-content">
+                <h5>Hiking Little Adam's Peak</h5>
+                <span><i class="fas fa-calendar"></i> Mar 10, 2024</span>
+              </div>
+            </div>
+            <div class="recent-post">
+              <div class="recent-post-img">
+                <img src="images/train-journey.jpg" alt="Recent Post">
+              </div>
+              <div class="recent-post-content">
+                <h5>Kandy to Ella Train Journey</h5>
+                <span><i class="fas fa-calendar"></i> Mar 5, 2024</span>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Tags Widget -->
+          <div class="sidebar-widget reveal">
+            <h4 class="widget-title">Popular Tags</h4>
+            <div class="tag-cloud">
+              <a href="#" class="tag">Ella</a>
+              <a href="#" class="tag">Sri Lanka</a>
+              <a href="#" class="tag">Hiking</a>
+              <a href="#" class="tag">Waterfalls</a>
+              <a href="#" class="tag">Tea</a>
+              <a href="#" class="tag">Photography</a>
+              <a href="#" class="tag">Travel Tips</a>
+              <a href="#" class="tag">Adventure</a>
+              <a href="#" class="tag">Nature</a>
+              <a href="#" class="tag">Culture</a>
+            </div>
+          </div>
+          
+          <!-- Newsletter Widget -->
+          <div class="sidebar-widget reveal">
+            <h4 class="widget-title">Newsletter</h4>
+            <p style="color: var(--gray); font-size: 0.9rem; margin-bottom: 20px;">Subscribe to get the latest travel tips and updates from Ella.</p>
+            <form>
+              <div class="form-group">
+                <input type="email" placeholder="Your email address" class="form-input">
+              </div>
+              <button type="submit" class="btn btn-primary" style="width: 100%;">
+                <i class="fas fa-paper-plane"></i> Subscribe
+              </button>
+            </form>
+          </div>
+        </aside>
+        
+      </div>
+    </div>
+  </section>
+  
+  <!-- ============================================
+       CTA SECTION
+       ============================================ -->
+  <section class="hero" style="height: 50vh; min-height: 400px;">
+    <div class="hero-bg" style="background-image: url('images/ella-gap.webp'); background-attachment: scroll;"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h2 class="hero-title" style="font-size: clamp(2rem, 5vw, 3.5rem);">Have Questions?</h2>
+      <p class="hero-description">Contact us for personalized travel advice and tour recommendations.</p>
+      <div class="hero-buttons">
+        <a href="contact.html" class="btn btn-primary">
+          <i class="fas fa-envelope"></i>
+          Get in Touch
+        </a>
+        <a href="tel:+94771234567" class="btn btn-secondary">
+          <i class="fas fa-phone"></i>
+          Call Us
+        </a>
+      </div>
+    </div>
+  </section>
+  
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo" style="margin-bottom: 20px; display: inline-flex;">
+            <div class="logo-icon">
+              <i class="fas fa-mountain"></i>
+            </div>
+            <span class="logo-text">Ella <span>Day</span> Tours</span>
+          </a>
+          <p class="footer-text">Your trusted partner for unforgettable adventures in Ella, Sri Lanka. We create memories that last a lifetime.</p>
+          <div class="social-links">
+            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-tripadvisor"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+            <li><a href="places.html"><i class="fas fa-chevron-right"></i> Places in Ella</a></li>
+            <li><a href="gallery.html"><i class="fas fa-chevron-right"></i> Gallery</a></li>
+            <li><a href="blog.html"><i class="fas fa-chevron-right"></i> Blog</a></li>
+            <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+            <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h4 class="footer-title">Popular Tours</h4>
+          <ul class="footer-links">
+            <li><a href="places.html"><i class="fas fa-chevron-right"></i> Nine Arch Bridge</a></li>
+            <li><a href="places.html"><i class="fas fa-chevron-right"></i> Little Adam's Peak</a></li>
+            <li><a href="places.html"><i class="fas fa-chevron-right"></i> Ravana Falls</a></li>
+            <li><a href="places.html"><i class="fas fa-chevron-right"></i> Tea Plantations</a></li>
+            <li><a href="places.html"><i class="fas fa-chevron-right"></i> Ella Rock</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h4 class="footer-title">Contact Info</h4>
+          <ul class="footer-contact">
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <span>123 Main Street, Ella,<br>Uva Province, Sri Lanka</span>
+            </li>
+            <li>
+              <i class="fas fa-phone"></i>
+              <span>+94 76 217 4104</span>
+            </li>
+            <li>
+              <i class="fas fa-envelope"></i>
+              <span>info@elladaytours.com</span>
+            </li>
+            <li>
+              <i class="fas fa-clock"></i>
+              <span>Daily: 6:00 AM - 8:00 PM</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2024 Ella Day Tours. All rights reserved. | Website created by <a href="#">Growth Code Studio</a></p>
+      </div>
+    </div>
+  </footer>
+  
+  <!-- ============================================
+       WHATSAPP BUTTON
+       ============================================ -->
+  <a href="https://wa.me/94762174104" class="whatsapp-btn" target="_blank" title="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+  
+  <!-- ============================================
+       GO TO TOP BUTTON
+       ============================================ -->
+  <div class="go-top">
+    <i class="fas fa-chevron-up"></i>
+  </div>
+  
+  <!-- Custom JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>
